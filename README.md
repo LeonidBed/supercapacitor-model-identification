@@ -120,7 +120,7 @@ physical validation.
 
 ## Release and citation
 
-This is a pre-release reproducibility bundle. The project owner should confirm
-the author list and choose a code/data license before making the GitHub
-repository public. No peer-review or publication status is asserted.
+This is a public pre-release reproducibility bundle. Final author attribution
+and code/data licenses await the project owner's confirmation. No license is
+granted by this bundle, and no peer-review or publication status is asserted.
 Please see [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md).
