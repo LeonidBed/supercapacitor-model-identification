@@ -1,0 +1,7 @@
+parameter,value,unit,status
+R0,0.059801,ohm,reference_not_independently_identified
+delta_R,0.043969,ohm,reference_not_independently_identified
+tau_R,3.881,s,reference_not_independently_identified
+C0,7.571,F,reference_not_independently_identified
+delta_C,2.779,F,reference_not_independently_identified
+tau_C,507.79,s,reference_not_independently_identified
